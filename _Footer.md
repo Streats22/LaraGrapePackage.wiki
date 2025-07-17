@@ -2,8 +2,8 @@
 
 <div align="center">
 
-_This documentation is part of the [LaraGrape](https://github.com/your-org/laragrape) project.  
-Have suggestions or found an issue? [Open an issue](https://github.com/your-org/laragrape/issues) or [contribute](https://github.com/your-org/laragrape/pulls)!_
+_This documentation is part of the [LaraGrape](https://github.com/Streats22/LaraGrapePackage) project.  
+Have suggestions or found an issue? [Open an issue](https://github.com/Streats22/LaraGrapePackage/issues) or [contribute](https://github.com/Streats22/LaraGrapePackage/pulls)!_
 
 <br/>
 
