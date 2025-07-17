@@ -477,10 +477,10 @@ cat public/css/laralgrape-site-theme.css
 
 ## 📚 Related Documentation
 
-- [Admin Panel](../admin-panel/overview.md) - Admin interface guide
-- [Customization](../development/customization.md) - Extending themes
-- [Commands Reference](../reference/commands.md) - Artisan commands
-- [Troubleshooting](../troubleshooting/common-issues.md) - Common issues
+- [Admin Panel](Admin Panel.md) - Admin interface guide
+- [Customization](customization.md) - Extending themes
+- [Commands Reference](Commands.md) - Artisan commands
+- [Troubleshooting](Common Issues.md) - Common issues
 
 ---
 

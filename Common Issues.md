@@ -446,10 +446,10 @@ When experiencing issues, try this order:
 
 ## 📚 Related Documentation
 
-- [Installation Guide](../installation.md)
-- [Block System](../blocks/overview.md)
-- [API Reference](../api/overview.md)
-- [Component System](../components/overview.md)
+- [Installation Guide](installation.md)
+- [Block System](Block System.md)
+- [API Reference](Api Reference.md)
+- [Component System](Block System.md)
 
 ---
 

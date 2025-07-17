@@ -336,11 +336,11 @@ Feel free to extend LaraGrape with:
 
 ## 📚 Additional Resources
 
-- [Block System Documentation](blocks/overview.md)
-- [Component System Documentation](components/overview.md)
-- [Custom Blocks Documentation](custom-blocks/overview.md)
-- [API Documentation](api/overview.md)
-- [Troubleshooting Guide](troubleshooting/common-issues.md)
+- [Block System Documentation](Block System.md)
+- [Component System Documentation](Block System.md)
+- [Custom Blocks Documentation](Custom Block System.md)
+- [API Documentation](Api Reference.md)
+- [Troubleshooting Guide](Common Issues.md)
 
 ---
 

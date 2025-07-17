@@ -672,10 +672,10 @@ class BlockResource extends JsonResource
 
 ## 📚 Related Documentation
 
-- [Block System](../blocks/overview.md) - Understanding blocks
-- [Custom Blocks](../custom-blocks/overview.md) - Creating custom blocks
-- [API Reference](../api/overview.md) - Service classes and methods
-- [Admin Panel](../admin-panel/overview.md) - Admin interface
+- [Block System](Block System.md) - Understanding blocks
+- [Custom Blocks](Custom Block System.md) - Creating custom blocks
+- [API Reference](Api Reference.md) - Service classes and methods
+- [Admin Panel](Admin Panel.md) - Admin interface
 
 ---
 

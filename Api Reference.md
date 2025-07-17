@@ -546,11 +546,11 @@ try {
 
 ## 📚 Related Documentation
 
-- [Installation Guide](../installation.md)
-- [Block System](../blocks/overview.md)
-- [Component System](../components/overview.md)
-- [Custom Blocks](../custom-blocks/overview.md)
-- [Troubleshooting](../troubleshooting/common-issues.md)
+- [Installation Guide](installation.md)
+- [Block System](Block System.md)
+- [Component System](Block System.md)
+- [Custom Blocks](Custom Block System.md)
+- [Troubleshooting](Common Issues.md)
 
 ---
 

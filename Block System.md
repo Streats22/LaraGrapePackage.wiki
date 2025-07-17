@@ -314,10 +314,10 @@ $stats = $blockService->getBlockStatistics();
 
 ## 📚 Related Documentation
 
-- [Custom Blocks](custom-blocks/overview.md) - Visual block builder
-- [Component System](components/overview.md) - Modular components
-- [GrapesJS Integration](grapesjs/overview.md) - Visual editor
-- [API Reference](api/overview.md) - Service classes
+- [Custom Blocks](Custom Block System.md) - Visual block builder
+- [Component System](Block System.md) - Modular components
+- [GrapesJS Integration](GrapeJs Intergration.md) - Visual editor
+- [API Reference](Api Reference.md) - Service classes
 
 ---
 

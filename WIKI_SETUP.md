@@ -58,21 +58,21 @@ docs/
 ### ✅ Created Pages
 
 #### Core Documentation ✅ Complete
-- **[Main Wiki Index](README.md)** - Entry point with comprehensive navigation
+- **[Main Wiki Index](NAVIGATION.md)** - Entry point with comprehensive navigation
 - **[Navigation Guide](NAVIGATION.md)** - Help users find what they need
 - **[Installation Guide](installation.md)** - Complete setup instructions
-- **[Quick Start Guide](getting-started/quick-start.md)** - Get up and running fast
+- **[Quick Start Guide](quick-start.md)** - Get up and running fast
 
 #### System Documentation ✅ Complete
-- **[Block System](blocks/overview.md)** - Dynamic block loading and management
-- **[Custom Blocks](custom-blocks/overview.md)** - Visual block builder system
-- **[GrapesJS Integration](grapesjs/overview.md)** - Visual editor documentation
-- **[API Reference](api/overview.md)** - Service classes and methods
-- **[Admin Panel](admin-panel/overview.md)** - Filament interface guide
-- **[Customization Guide](development/customization.md)** - Extending LaraGrape
-- **[Commands Reference](reference/commands.md)** - Artisan commands
-- **[Tailwind CSS Integration](theming/tailwind.md)** - Dynamic theming system
-- **[Troubleshooting](troubleshooting/common-issues.md)** - Common issues and solutions
+- **[Block System](Block System.md)** - Dynamic block loading and management
+- **[Custom Blocks](Custom Block System.md)** - Visual block builder system
+- **[GrapesJS Integration](GrapeJs Intergration.md)** - Visual editor documentation
+- **[API Reference](Api Reference.md)** - Service classes and methods
+- **[Admin Panel](Admin Panel.md)** - Filament interface guide
+- **[Customization Guide](customization.md)** - Extending LaraGrape
+- **[Commands Reference](Commands.md)** - Artisan commands
+- **[Tailwind CSS Integration](tailwind.md)** - Dynamic theming system
+- **[Troubleshooting](Common Issues.md)** - Common issues and solutions
 
 ### ✅ Updated Main README
 

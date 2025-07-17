@@ -395,10 +395,10 @@ const editor = grapesjs.init({
 
 ## 📚 Related Documentation
 
-- [Block System](../blocks/overview.md) - Understanding blocks
-- [Custom Blocks](../custom-blocks/overview.md) - Creating custom blocks
-- [Admin Panel](../admin-panel/overview.md) - Admin interface
-- [API Reference](../api/overview.md) - Service classes
+- [Block System](Block System.md) - Understanding blocks
+- [Custom Blocks](Custom Block System.md) - Creating custom blocks
+- [Admin Panel](Admin Panel.md) - Admin interface
+- [API Reference](Api Reference.md) - Service classes
 
 ---
 

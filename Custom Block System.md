@@ -479,10 +479,10 @@ document.addEventListener('DOMContentLoaded', function() {
 
 ## 📚 Related Documentation
 
-- [Block System](../blocks/overview.md) - Understanding the block system
-- [Admin Panel](../admin-panel/overview.md) - Admin interface guide
-- [GrapesJS Integration](../grapesjs/overview.md) - Visual editor integration
-- [API Reference](../api/overview.md) - Service classes and methods
+- [Block System](Block System.md) - Understanding the block system
+- [Admin Panel](Admin Panel.md) - Admin interface guide
+- [GrapesJS Integration](GrapeJs Intergration.md) - Visual editor integration
+- [API Reference](Api Reference.md) - Service classes and methods
 
 ---
 
