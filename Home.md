@@ -144,7 +144,7 @@ php artisan laragrape:setup --migrate
 - **[Setup Guide](LARALGRAPE_SETUP.md)** - Complete installation and configuration
 - **[Block System](BLOCKS_README.md)** - Dynamic block loading and management
 - **[Component System](COMPONENTS_README.md)** - Modular component architecture
-- **[Custom Blocks](CUSTOM_BLOCKS_README.md)** - Visual block builder guide
+- **[Custom Blocks](https://github.com/Streats22/LaraGrapePackage/wiki/Custom-Blocks)** - Visual block builder guide
 - **[API Documentation](API_README.md)** - Service classes and methods
 - **[Troubleshooting](TROUBLESHOOTING.md)** - Common issues and solutions
 
